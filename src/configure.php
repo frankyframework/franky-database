@@ -7,7 +7,7 @@ class configure
     function __construct()
     {
 
-        $this->db = include((!empty($_SERVER['DOCUMENT_ROOT']) ? $_SERVER['DOCUMENT_ROOT'] : __DIR__)."/configure/databases.php");
+        $this->db = include($_SERVER['DOCUMENT_ROOT']."/../configure/databases.php");
 
     }
 
